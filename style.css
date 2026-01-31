@@ -1,0 +1,241 @@
+* {
+    box-sizing: border-box;
+    border: 0 solid;
+    margin: 0;
+    padding: 0;
+}
+
+
+@font-face {
+    font-family: yekan;
+    src: url(./fonts/YekanBakhFaNum-Bold.woff);
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: yekan;
+    src: url(./fonts/YekanBakhFaNum-Regular.woff);
+    font-weight: normal;
+}
+
+.gray {
+    background-color: #edf4fc;
+    width: 100%;
+    padding: 128px 0;
+
+}
+
+.banercontainer {
+    margin: 20px auto;
+    margin-bottom: 90px;
+    width: 1184px;
+}
+
+.baner1 {
+
+    max-width: 1184px;
+    width: 100%;
+    background-color: #001216;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem 4rem;
+    border-radius: 10px;
+    font-family: yekan;
+    font-weight: normal
+}
+
+
+
+.baner1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+
+}
+
+.textt h1 {
+    color: white;
+
+}
+
+
+.textt {
+    color: #39c7c4;
+    text-align: center;
+    z-index: 2;
+
+
+}
+
+.card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 24px;
+    font-family: yekan;
+    font-weight: normal;
+    width: 100%;
+}
+
+.card:hover {
+
+    box-shadow: 0 0 20px 3px rgb(198, 198, 198);
+    transform: translateY(6px);
+    transition: 400ms;
+}
+
+
+.center {
+    margin: 0 auto;
+    max-width: 1184px;
+    width: 100%;
+    font-family: yekan;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+
+}
+
+.cardcontainer {
+    gap: 24px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding-top: 40px;
+}
+
+
+
+.card h4 {
+    color: #293240;
+}
+
+.circle1 img {
+    width: 24px;
+    height: 24px;
+
+
+    width: fit-content;
+    height: fit-content;
+    background-color: #e5f9f9;
+    border: solid 2px #63a59f;
+    border-radius: 10000px;
+    padding: 15px;
+
+}
+
+.waycontainer {
+    margin: 0 auto;
+
+    max-width: 1184px;
+    width: 100%;
+    display: flex;
+
+    gap: 10px;
+}
+
+
+.circle {
+    width: 10px;
+    height: 10px;
+    background-color: #e5f9f9;
+    border: solid 2px #63a59f;
+    padding: 20px;
+    border-radius: 10000px;
+    font-family: yekan;
+    font-weight: bold;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #63a59f;
+}
+
+.circle img {
+    width: 40px;
+    height: 36px;
+}
+
+
+
+.line {
+    display: flex;
+    border-top: 2px dashed #00a6a6;
+    width: 220px;
+}
+
+.rah {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    align-items: center;
+    text-align: center;
+}
+
+.stepcontainer {
+    max-width: 1184px;
+    width: 100%;
+    margin: 20px auto;
+    display: flex;
+    gap: 20px;
+
+}
+
+.step1 {
+    width: 278px;
+    height: 134px;
+    font-family: yekan;
+    font-weight: normal;
+}
+
+.title {
+    font-family: yekan;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 1184px;
+    width: 100%;
+    margin: 128px auto;
+
+}
+
+.baner2 {
+    max-width: 1184px;
+    width: 100%;
+    background-color: #001216;
+    margin: 158px auto;
+    position: relative;
+    border-radius: 10px;
+}
+
+.b-container {
+    width: 106%;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    padding: 2rem 4rem;
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-family: yekan;
+    font-weight: normal
+}
+
+
+.text-2 {
+    color: white;
+    width: 520px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
